@@ -1,6 +1,6 @@
 # Ternary training
 
-Experiments on how to train models whose weights are constrained to three values. This repo focuses on training behavior and reproducible comparisons. The recurrent architecture and its existing experiments live in [ternary-recurrent-lm](https://github.com/UltDstroyer/ternary-recurrent-lm).
+Experiments on how to train models whose weights are constrained to three values. This repo focuses on training behavior and reproducible comparisons. The recurrent architecture and its existing experiments live in [ternary-recurrence](https://github.com/UltDstroyer/ternary-recurrence).
 
 ## First experiment
 
